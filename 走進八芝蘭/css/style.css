@@ -1,0 +1,453 @@
+body {
+      background-color: #F3E3C8;
+      color: #22362F;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "微軟正黑體", "PingFang TC", sans-serif;
+      font-size: 1.05rem;
+      font-weight: 400;
+      line-height: 1.9;
+      letter-spacing: 0.01em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    p {
+      margin-bottom: 1.35em;
+      overflow-wrap: break-word;
+      text-wrap: pretty;
+    }
+
+    li {
+      line-height: 1.9;
+      overflow-wrap: break-word;
+    }
+
+    strong, b {
+      font-weight: 700;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: "Noto Serif TC", "PMingLiU", "新細明體", serif;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: 0.03em;
+      overflow-wrap: break-word;
+      text-wrap: balance;
+      font-feature-settings: "palt" 1;
+    }
+    h1 {
+      margin-top: 32px;
+      margin-bottom: 22px;
+      font-size: clamp(2rem, 4.5vw, 2.65rem);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+    }
+    h2 {
+      font-size: 1.6rem;
+    }
+    h4 {
+      margin-top: 1.7em;
+      margin-bottom: 0.7em;
+      font-size: 1.45rem;
+    }
+    h5, .card-title {
+      margin-top: 28px;
+      margin-bottom: 0.65em;
+      font-size: 1.28rem;
+      line-height: 1.45;
+      letter-spacing: 0.02em;
+    }
+    .card-title {
+      margin-top: 0;
+    }
+    .card-text {
+      margin-bottom: 1.1em;
+      font-size: 1rem;
+      line-height: 1.85;
+    }
+    .accordion-button {
+      font-family: "Noto Serif TC", "PMingLiU", "新細明體", serif;
+      font-size: 1.12rem;
+      line-height: 1.45;
+      letter-spacing: 0.03em;
+    }
+    .accordion-body {
+      font-size: 1.02rem;
+      line-height: 1.9;
+    }
+    .badge {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      font-size: 0.88rem !important;
+      font-weight: 500;
+      line-height: 1.6;
+      letter-spacing: 0.03em;
+      white-space: normal;
+      text-align: left;
+    }
+    p > span.text-danger {
+      margin-right: 0.5em;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+    
+    h1::after {
+      content: "";
+      display: block;
+      width: 76px;
+      height: 5px;
+      margin-top: 14px;
+      border-radius: 3px;
+      background: linear-gradient(90deg, #B7372E, #D98E32);
+    }
+
+    .page {
+      display: none;
+      padding-bottom: 36px;
+    }
+    .page.active {
+      display: block;
+    }
+
+    .container .navbar.navbar-expand-lg.navbar-light.bg-light {
+      background-image: linear-gradient(180deg, #22362F 0%, #2E4A3F 100%);
+      border-radius: 0 0 22px 22px;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+    
+    .navbar-nav.me-auto .nav-item .nav-link {
+      color: #FAF5EC;
+      padding-left: 12px;
+      padding-right: 12px;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    
+    .navbar-nav.me-auto .nav-item .nav-link:hover {
+      color: #D98E32;
+    }
+    
+    .navbar-nav.me-auto .nav-item.active .nav-link,
+    .navbar-nav.me-auto .nav-item .nav-link.active {
+      color: #FFFFFF;
+      background-color: #B7372E;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    
+    .navbar .navbar-toggler {
+      background-color: #FAF5EC;
+    }
+    
+    .navbar .dropdown-menu {
+      background-color: #22362F;
+      border: 1px solid #D98E32;
+      border-radius: 12px;
+    }
+    
+    .navbar .dropdown-item {
+      color: #FAF5EC;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      line-height: 1.7;
+      letter-spacing: 0.03em;
+    }
+    
+    .navbar .dropdown-item:hover,
+    .navbar .dropdown-item:focus,
+    .navbar .dropdown-item:active,
+    .navbar .dropdown-item.active {
+      background-color: #2E4A3F;
+      color: #D98E32;
+    }
+
+    .carousel {
+      margin-top: 22px;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 16px 36px rgba(34, 54, 47, 0.3);
+    }
+    .carousel-item img {
+      width: 100%;
+      height: 540px;
+      object-fit: cover;
+    }
+    
+    .carousel-caption {
+      background-color: rgba(34, 54, 47, 0.88);
+      color: #F2C078;
+      border-radius: 22px;
+      padding: 20px 34px;
+      bottom: 36px;
+    }
+    .carousel-caption h5 {
+      margin-bottom: 0.35em;
+      font-size: clamp(2.1rem, 5vw, 3.2rem) !important;
+      font-weight: 900;
+      line-height: 1.25;
+      letter-spacing: 0.06em;
+    }
+    .carousel-caption p {
+      margin-bottom: 0.25em;
+      font-size: 1.05rem;
+      font-weight: 500;
+      line-height: 1.8;
+      letter-spacing: 0.02em;
+    }
+
+    .card {
+      --bs-card-bg: #FFF9EE;
+    }
+    .badge.bg-white,
+    .bg-white {
+      background-color: #FFF9EE !important;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      transition: transform 0.3s;
+    }
+    .card-img-top {
+      height: 212px;
+      object-fit: cover;
+    }
+
+    .side-img {
+      width: 100%;
+      height: 368px;
+      object-fit: cover;
+      border-radius: 22px;
+      box-shadow: 0 14px 32px rgba(34, 54, 47, 0.25);
+    }
+    
+    .rounded-circle {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border: 5px solid #FFFFFF;
+    }
+
+    .btn-primary {
+      --bs-btn-bg: #B7372E;
+      --bs-btn-color: #FFFFFF;
+      --bs-btn-hover-color: #FFFFFF;
+      --bs-btn-border-color: #B7372E;
+      --bs-btn-hover-bg: #8F2A23;
+      --bs-btn-hover-border-color: #8F2A23;
+      border-radius: 999px;
+      padding: 8px 22px;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: 0.05em;
+    }
+
+    .accordion {
+      --bs-accordion-bg: #FFF9EE;
+      --bs-accordion-btn-bg: #B7CFDA;
+      --bs-accordion-btn-color: #22362F;
+      --bs-accordion-active-bg: #22362F;
+      --bs-accordion-active-color: #F2C078;
+    }
+
+    .tag {
+      background-color: #B7CFDA;
+      color: #22362F;
+      border-radius: 12px;
+      padding: 2px 10px;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "微軟正黑體", sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      line-height: 1.6;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    #home > p > .tag {
+      padding: 4px 8px 4px 16px;
+      font-family: "Noto Serif TC", "PMingLiU", "新細明體", serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+
+    .legend {
+      background-color: #20362E;
+      color: #FAF5EC;
+      border-radius: 28px;
+      padding: 26px 42px 44px;
+      margin-top: 26px;
+    }
+    .legend h4,
+    .legend .card-title {
+      color: #F2C078;
+    }
+    .legend .card {
+      background-color: #2E4A3F;
+      color: #FAF5EC;
+    }
+
+    footer {
+      background-color: #22362F;
+      color: #FAF5EC;
+      border-radius: 22px 22px 0 0;
+      padding: 30px 20px 14px;
+      margin-top: 46px;
+      font-size: 0.98rem;
+      line-height: 1.85;
+      letter-spacing: 0.02em;
+    }
+    footer p {
+      margin-bottom: 0.8em;
+    }
+    footer p.fs-5 {
+      font-family: "Noto Serif TC", "PMingLiU", "新細明體", serif;
+      font-size: 1.35rem !important;
+      font-weight: 900;
+      line-height: 1.4;
+      letter-spacing: 0.08em;
+    }
+    footer a {
+      font-weight: 500;
+    }
+    .legend .card-text {
+      font-size: 0.98rem;
+    }
+
+    @media (max-width: 1200px) {
+      .navbar-nav.me-auto .nav-item .nav-link {
+        padding-left: 8px;
+        padding-right: 8px;
+        letter-spacing: 0.02em;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        font-size: 1rem;
+        line-height: 1.9;
+      }
+      .carousel-item img {
+        height: 400px;
+      }
+      .carousel-caption {
+        padding: 16px 18px;
+        bottom: 28px;
+      }
+      .carousel-caption h5 {
+        font-size: 2rem !important;
+        letter-spacing: 0.04em;
+      }
+      .carousel-caption p {
+        font-size: 0.98rem;
+        line-height: 1.7;
+      }
+      .side-img {
+        height: 280px;
+      }
+      .legend {
+        padding: 16px 20px 30px;
+      }
+      h1 {
+        margin-top: 26px;
+        font-size: 1.95rem;
+        letter-spacing: 0.03em;
+      }
+      h4 {
+        font-size: 1.3rem;
+      }
+      h5, .card-title {
+        font-size: 1.18rem;
+      }
+      .accordion-button {
+        font-size: 1.05rem;
+      }
+      .accordion-body {
+        font-size: 1rem;
+      }
+      .card-text {
+        font-size: 0.98rem;
+      }
+      .navbar-nav.me-auto .nav-item .nav-link {
+        font-size: 1.02rem;
+        line-height: 1.6;
+      }
+      .btn-primary {
+        font-size: 0.95rem;
+        letter-spacing: 0.03em;
+      }
+      footer p.fs-5 {
+        font-size: 1.15rem !important;
+        letter-spacing: 0.05em;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+      .carousel-caption h5 {
+        font-size: 1.75rem !important;
+      }
+      #home > p > .tag {
+        font-size: 0.82rem;
+        letter-spacing: 0.2em;
+      }
+      .badge {
+        font-size: 0.85rem !important;
+      }
+    }
+  
+    .card {
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .accordion-item {
+      border-radius: 18px !important;
+      overflow: hidden;
+      margin-bottom: 12px;
+      border: 1px solid #E8D9BE;
+    }
+    .accordion-item:first-of-type .accordion-button {
+      border-top-left-radius: 18px;
+      border-top-right-radius: 18px;
+    }
+    .accordion-item:last-of-type .accordion-button.collapsed {
+      border-bottom-left-radius: 18px;
+      border-bottom-right-radius: 18px;
+    }
+    img.rounded {
+      border-radius: 18px !important;
+    }
+    .carousel-indicators {
+      list-style: none;
+      margin-bottom: 1rem;
+      padding-left: 0;
+    }
+    .content-box {
+      background-color: #FFF9EE;
+      border: 1px solid #E8D9BE;
+      border-radius: 22px;
+      box-shadow: 0 10px 28px rgba(34, 54, 47, 0.12);
+      padding: 28px 34px 12px;
+      margin-bottom: 26px;
+    }
+    .content-box > h4:first-child {
+      margin-top: 0.2em;
+    }
+    .row .content-box {
+      height: 100%;
+      margin-bottom: 0;
+    }
+    @media (max-width: 768px) {
+      .content-box {
+        padding: 20px 20px 6px;
+        border-radius: 18px;
+      }
+    }
+.content-box{color:#22362F}
+.content-box h1,.content-box h2,.content-box h3,.content-box h4,.content-box h5,.content-box p,.content-box li{color:#22362F}
+.legend .content-box h4{color:#B7372E}
